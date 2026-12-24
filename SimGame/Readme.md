@@ -4,4 +4,4 @@ Winning this game requires catching the rules and taking advantage of them. <br>
 I developed this game at age 18 and enjoyed seeing users try the challenge and succeed. <br>
 Try it too! Then get AI assitance to implement your own rules. Are they making a fun game? <br> 
 <br>
-[https://raw.githubusercontent.com/Pr4Et/Education/main/SimGame/SIM-web.html]  <br>
+[https://github.io?/Pr4Et/Education/main/SimGame/SIM-web.html]  <br>
